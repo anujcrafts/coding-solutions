@@ -36,7 +36,7 @@ In SQL `Select * from Table_Name` is used to print table in console.
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T05:59:49.285Z  
+**Submitted:** 2026-12-15T05:59:57.980Z  
 
 ```sql
 /*Click on Submit to check the output.
