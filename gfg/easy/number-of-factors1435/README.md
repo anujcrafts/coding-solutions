@@ -21,7 +21,7 @@ Explanation: 25 has 3 factors 1, 5, 25
 **Language:** Python  
 **Runtime:** 0.03 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T11:13:45.096Z  
+**Submitted:** 2026-12-19T11:16:05.327Z  
 
 ```py
 import math as m
