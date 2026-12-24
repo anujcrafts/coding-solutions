@@ -21,9 +21,9 @@ Explanation: Both -12 and -18 are closest to -15 and divisible by 6, but -18 has
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.02 s  
+**Runtime:** 0.03 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T02:56:51.988Z  
+**Submitted:** 2026-12-24T13:29:16.339Z  
 
 ```py
 class Solution:
